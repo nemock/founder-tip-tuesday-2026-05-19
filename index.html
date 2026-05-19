@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Founder Tip Tuesday · Week of May 19, 2026 · Base Reality Group</title>
+<meta name="description" content="Founder Tip Tuesday for the week of May 19, 2026. Three operator tips on moving before you have to: DropInBlog breaking a four-year plateau, Marcel Fahle going all-in after 17 years, and Arielle Jackson on why AI-powered is not a position. Base Reality Group, hard-tech founder advisory." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --forest: #1E3A2F;
+    --forest-elevated: #234837;
+    --brass: #C9A24A;
+    --parchment: #F0E8D2;
+    --near-black: #1A1A1A;
+    --mid-grey: #4A4A4A;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: var(--forest);
+    color: var(--parchment);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+    overflow: hidden;
+  }
+  .stage {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 120px 80px 320px;
+  }
+  .slide {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 120px 80px 320px;
+    opacity: 0;
+    transform: translateX(24px);
+    transition: opacity 480ms ease, transform 480ms ease;
+    pointer-events: none;
+  }
+  .slide.active {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+  }
+  .slide-inner { width: 100%; max-width: 1100px; }
+
+  h1.display {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: clamp(64px, 7vw, 120px);
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+    color: var(--parchment);
+  }
+  h1.display .italic {
+    font-style: italic;
+    color: var(--brass);
+  }
+  h2.hl {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: clamp(52px, 5.6vw, 92px);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    color: var(--parchment);
+  }
+  h2.hl .italic { font-style: italic; color: var(--brass); }
+  p.lead {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(20px, 1.6vw, 26px);
+    line-height: 1.55;
+    color: rgba(240, 232, 210, 0.82);
+    max-width: 900px;
+    margin-top: 28px;
+  }
+  .eyebrow {
+    display: inline-block;
+    background: var(--brass);
+    color: var(--forest);
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 8px 14px;
+    border-radius: 999px;
+    margin-bottom: 32px;
+  }
+  .rule {
+    width: 96px;
+    height: 3px;
+    background: var(--brass);
+    margin: 28px 0 28px 0;
+  }
+  .meta {
+    font-size: 18px;
+    color: rgba(240, 232, 210, 0.7);
+    margin-top: 32px;
+    font-weight: 500;
+  }
+  .meta b {
+    color: var(--parchment);
+    font-weight: 600;
+  }
+
+  .big-num {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: clamp(160px, 20vw, 340px);
+    line-height: 0.92;
+    letter-spacing: -0.04em;
+    color: var(--brass);
+  }
+  .big-num .unit {
+    display: block;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: clamp(20px, 1.6vw, 28px);
+    color: var(--parchment);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-top: 18px;
+    line-height: 1.4;
+  }
+
+  .facts {
+    list-style: none;
+    margin-top: 16px;
+  }
+  .facts li {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(20px, 1.7vw, 28px);
+    color: var(--parchment);
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(240, 232, 210, 0.14);
+    display: flex;
+    align-items: baseline;
+    gap: 18px;
+  }
+  .facts li:last-child { border-bottom: none; }
+  .facts .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--brass);
+    flex-shrink: 0;
+    transform: translateY(-4px);
+  }
+
+  .cta-block { text-align: center; }
+  .cta-url {
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: clamp(56px, 6vw, 96px);
+    letter-spacing: -0.02em;
+  }
+  .cta-url a {
+    color: var(--brass);
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 180ms ease;
+  }
+  .cta-url a:hover { border-bottom-color: var(--brass); }
+  .cta-sub {
+    font-family: 'Inter', sans-serif;
+    font-size: 22px;
+    color: rgba(240, 232, 210, 0.75);
+    margin-top: 36px;
+    letter-spacing: 0.04em;
+  }
+
+  .chapters {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 280px;
+    background: rgba(0, 0, 0, 0.32);
+    border-right: 1px solid rgba(240, 232, 210, 0.08);
+    padding: 40px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    z-index: 5;
+  }
+  .chapters .brand {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 1.15;
+    color: var(--parchment);
+    margin-bottom: 6px;
+  }
+  .chapters .brand .italic { font-style: italic; color: var(--brass); }
+  .chapters .wk {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(240, 232, 210, 0.55);
+    margin-bottom: 36px;
+  }
+  .chapters .chapter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: rgba(240, 232, 210, 0.62);
+    transition: background 180ms ease, color 180ms ease;
+    user-select: none;
+    border-left: 3px solid transparent;
+  }
+  .chapters .chapter:hover {
+    color: var(--parchment);
+    background: rgba(240, 232, 210, 0.04);
+  }
+  .chapters .chapter.active {
+    color: var(--parchment);
+    background: rgba(201, 162, 74, 0.18);
+    border-left-color: var(--brass);
+    font-weight: 500;
+  }
+  .chapters .chapter .num {
+    font-variant-numeric: tabular-nums;
+    font-size: 12px;
+    color: rgba(240, 232, 210, 0.4);
+    letter-spacing: 0.06em;
+    font-weight: 500;
+    min-width: 26px;
+  }
+  .chapters .chapter.active .num { color: var(--brass); }
+
+  .counter {
+    position: fixed;
+    top: 28px;
+    right: 36px;
+    font-family: 'Inter', sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-size: 15px;
+    letter-spacing: 0.1em;
+    color: rgba(240, 232, 210, 0.6);
+    z-index: 5;
+  }
+  .counter b { color: var(--parchment); font-weight: 600; }
+
+  .footer-tag {
+    position: fixed;
+    bottom: 28px;
+    right: 36px;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: rgba(240, 232, 210, 0.45);
+    z-index: 5;
+  }
+  .footer-tag a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px dotted rgba(201, 162, 74, 0.45);
+    transition: color 180ms ease, border-color 180ms ease;
+  }
+  .footer-tag a:hover {
+    color: var(--brass);
+    border-bottom-color: var(--brass);
+  }
+  .footer-tag .brass { color: var(--brass); }
+
+  .slide[data-kind="cover"] { text-align: left; }
+  .slide[data-kind="cover"] h1.display {
+    font-size: clamp(92px, 10vw, 180px);
+  }
+
+  .nav-hint {
+    position: fixed;
+    bottom: 28px;
+    left: 308px;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(240, 232, 210, 0.35);
+    z-index: 5;
+  }
+  .nav-hint kbd {
+    display: inline-block;
+    padding: 2px 6px;
+    border: 1px solid rgba(240, 232, 210, 0.2);
+    border-radius: 3px;
+    margin: 0 2px;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+  }
+  body.idle .nav-hint,
+  body.idle .counter { opacity: 0; transition: opacity 600ms ease; }
+</style>
+</head>
+<body>
+
+<aside class="chapters" id="chapters">
+  <div class="brand">Founder Tip <span class="italic">Tuesday</span></div>
+  <div class="wk">Week of May 19, 2026</div>
+</aside>
+
+<div class="counter" id="counter"><b>1</b> / 14</div>
+
+<main class="stage" id="stage">
+
+  <!-- Chapter 1: Open -->
+  <section class="slide active" data-chapter="1" data-kind="cover">
+    <div class="slide-inner">
+      <span class="eyebrow">Founder Tip Tuesday · Week of May 19, 2026</span>
+      <h1 class="display">Move before<br/><span class="italic">you have to.</span></h1>
+      <div class="rule"></div>
+      <p class="lead">Three operator stories from the past ten days. One bootstrapper broke a four-year plateau. One founder finally went all-in on a 17-year-old product. One brand strategist warns that positioning rots faster than founders think. Different stages, same lesson.</p>
+    </div>
+  </section>
+
+  <section class="slide" data-chapter="1">
+    <div class="slide-inner">
+      <span class="eyebrow">This week</span>
+      <ul class="facts">
+        <li><span class="dot"></span><span><b>Jesse Schoberg at DropInBlog.</b> Broke a four-year revenue plateau. Enterprise buyers were already on the site. Positioning kept them out.</span></li>
+        <li><span class="dot"></span><span><b>Marcel Fahle on Bold.</b> Hedged for 17 years with a stable job and a side project. Three paying customers ended the wait.</span></li>
+        <li><span class="dot"></span><span><b>Arielle Jackson at First Round.</b> AI-powered is not a position. Reposition every few months, not yearly.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Chapter 2: Jesse Schoberg / DropInBlog -->
+  <section class="slide" data-chapter="2">
+    <div class="slide-inner">
+      <span class="eyebrow">Indie Hackers · May 6, 2026</span>
+      <h2 class="hl">By the time growth slows, you are already <span class="italic">late.</span></h2>
+      <p class="meta"><b>Jesse Schoberg</b> · Co-founder of DropInBlog · Embeddable blog for sites that do not run on WordPress · Plateaued at seven figures for four years before the rebuild</p>
+    </div>
+  </section>
+
+  <section class="slide" data-chapter="2">
+    <div class="slide-inner">
+      <span class="eyebrow">Why it matters</span>
+      <h2 class="hl">Enterprise buyers were already <span class="italic">visiting.</span></h2>
+      <p class="lead">DropInBlog ran de-anonymization on traffic and saw the actual buyers were already on the site. Enterprise companies. They were not converting because the positioning, the tiering, and the lack of a demo motion told them the product was not for them. Same traffic. Different story. Now north of $83K MRR.</p>
+    </div>
+  </section>
+
+  <section class="slide" data-chapter="2">
+    <div class="slide-inner" style="display:flex; align-items:center; gap:80px; flex-wrap:wrap;">
+      <div style="flex: 0 0 auto;">
+        <span class="big-num">$83K<span class="unit">MRR after the rebuild<br/>four-year plateau broken · three full-time hires<br/>new tiers · first-ever demo motion</span></span>
+      </div>
+      <div style="flex: 1 1 340px; max-width: 520px;">
+        <p class="lead" style="color: var(--parchment); font-size: clamp(20px, 1.6vw, 28px);">Schoberg's line: by the time growth slows, you are already late. SEO had hit its ceiling years before he acted on it. The fix was not more traffic. It was credibility signaling that let the right buyers stop disqualifying themselves.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chapter 3: Marcel Fahle / Bold -->
+  <section class="slide" data-chapter="3">
+    <div class="slide-inner">
+      <span class="eyebrow">Indie Hackers · May 8, 2026</span>
+      <h2 class="hl">Hedging masquerades as <span class="italic">strategy.</span></h2>
+      <p class="meta"><b>Marcel Fahle</b> · Built Bold for 17 years as a side project · Left a principal engineer role at Commercetools in August 2025 · Now an AI-native video intelligence platform for coaching programs</p>
+    </div>
+  </section>
+
+  <section class="slide" data-chapter="3">
+    <div class="slide-inner">
+      <span class="eyebrow">What changed</span>
+      <ul class="facts">
+        <li><span class="dot"></span><span><b>Three paying customers.</b> Viva Tuition (2,500 videos), HRT University (300 hours), FounderWell. Bold hit $3K MRR at $700 to $1,500 per customer.</span></li>
+        <li><span class="dot"></span><span><b>Consulting funds the runway.</b> Sprint Zero brings in $10K to $15K a month. Stops the burn without distracting from the product.</span></li>
+        <li><span class="dot"></span><span><b>Customer pull made the decision.</b> Fahle calls it for what it was: not prudence, hedging. Real customers ended the wait.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="slide" data-chapter="3">
+    <div class="slide-inner">
+      <h2 class="hl">"I would rather have one customer obsessed with the product than a hundred who showed up because of a clever <span class="italic">campaign.</span>"</h2>
+      <p class="lead">Bold sat as a side project for seventeen years because the cost of leaving a stable job was always higher than the cost of waiting. Three obsessed customers inverted that math. The signal a founder is waiting for is rarely a market report. It is usually a customer who refuses to leave.</p>
+    </div>
+  </section>
+
+  <!-- Chapter 4: Arielle Jackson / First Round -->
+  <section class="slide" data-chapter="4">
+    <div class="slide-inner">
+      <span class="eyebrow">First Round Review · May 2026</span>
+      <h2 class="hl">AI-powered is not a <span class="italic">position.</span></h2>
+      <p class="meta"><b>Arielle Jackson</b> · Head of Brand and Product Marketing at First Round Capital · Twenty years in product marketing at Google, Square, and a portfolio of First Round startups</p>
+    </div>
+  </section>
+
+  <section class="slide" data-chapter="4">
+    <div class="slide-inner">
+      <span class="eyebrow">What she is saying</span>
+      <ul class="facts">
+        <li><span class="dot"></span><span><b>Reposition every few months.</b> Cursor moved from AI-first editor, to direct IDE competitor, to agent orchestration in 18 months. Positioning is a living thing.</span></li>
+        <li><span class="dot"></span><span><b>Pick a point of view that repels people.</b> Nike's "everyone with a body is an athlete" filtered every decision for 40 years. A position that attracts everyone protects no one.</span></li>
+        <li><span class="dot"></span><span><b>Design that is hard to copy.</b> Clay's claymation, rainbow palette, and documentary videos make imitators look like parodies. Visual identity is a moat.</span></li>
+        <li><span class="dot"></span><span><b>Do not let LLMs write your brand.</b> Generic inputs make generic outputs. Sharp positioning plus a distinctive system turns AI from a slop machine into an amplifier.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="slide" data-chapter="4">
+    <div class="slide-inner">
+      <h2 class="hl">A position that fits everyone <span class="italic">protects no one.</span></h2>
+      <p class="lead">Jackson's point lands hardest for hard-tech founders right now. When infrastructure commoditizes, the only durable moat is the choice nobody else is willing to make. The AI-native label is not a position because every competitor can write it on a slide tomorrow. The Claude Café pop-up, the public refusal of a DoD contract, the decision to stop chasing one segment, those are positions.</p>
+    </div>
+  </section>
+
+  <!-- Chapter 5: Pattern of the week -->
+  <section class="slide" data-chapter="5">
+    <div class="slide-inner">
+      <span class="eyebrow">What the week tells us</span>
+      <h2 class="hl">Three founders. One <span class="italic">refusal to wait.</span></h2>
+      <p class="lead">Schoberg refused to keep optimizing a plateau. Fahle refused to keep calling hedging strategy. Jackson refuses to let founders treat positioning as a one-time event. Different stages, different verticals, same operating principle. The thing that breaks the cycle is rarely a new tactic. It is acting on a signal the founder has already been sitting on for too long.</p>
+    </div>
+  </section>
+
+  <section class="slide" data-chapter="5">
+    <div class="slide-inner">
+      <h2 class="hl">Stable is not a goal. It is a <span class="italic">warning.</span></h2>
+      <p class="lead">If the numbers are flat for a quarter, that is a data point. If they are flat for a year, the model is wrong. Plateaus in revenue, in pricing, in positioning, in your own decision to commit to the product. None of these resolve themselves. Each one of this week's founders found that the move they were avoiding was the move that worked. The tip for the week is small. Identify the move you have been postponing. Then act on it this week.</p>
+    </div>
+  </section>
+
+  <!-- Chapter 6: Close (CTA) -->
+  <section class="slide" data-chapter="6">
+    <div class="slide-inner cta-block">
+      <h2 class="hl" style="text-align:center;">Founders who <span class="italic">Finish.</span></h2>
+      <div class="rule" style="margin: 40px auto;"></div>
+      <div class="cta-url"><a href="https://davesaunders.net" target="_blank" rel="noopener">davesaunders.net</a></div>
+      <div class="cta-sub">Get the book. Base Reality Group · Hard-tech founder advisory.</div>
+    </div>
+  </section>
+
+</main>
+
+<div class="footer-tag"><a href="https://baserealitygroup.com" target="_blank" rel="noopener">Base Reality Group</a> <span class="brass">·</span> Founder Tip Tuesday</div>
+<div class="nav-hint">Use <kbd>&larr;</kbd> <kbd>&rarr;</kbd> to navigate · <kbd>F</kbd> fullscreen</div>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const counter = document.getElementById('counter');
+  const chaptersEl = document.getElementById('chapters');
+
+  const CHAPTERS = [
+    { num: '01', name: 'Open' },
+    { num: '02', name: 'Jesse Schoberg · DropInBlog' },
+    { num: '03', name: 'Marcel Fahle · Bold' },
+    { num: '04', name: 'Arielle Jackson · Positioning' },
+    { num: '05', name: 'Pattern of the week' },
+    { num: '06', name: 'Close' },
+  ];
+
+  CHAPTERS.forEach((ch, idx) => {
+    const el = document.createElement('div');
+    el.className = 'chapter';
+    el.dataset.chapter = String(idx + 1);
+    el.innerHTML = `<span class="num">${ch.num}</span><span>${ch.name}</span>`;
+    el.addEventListener('click', () => {
+      const first = slides.findIndex(s => s.dataset.chapter === String(idx + 1));
+      if (first >= 0) goTo(first);
+    });
+    chaptersEl.appendChild(el);
+  });
+
+  let current = 0;
+
+  function render() {
+    slides.forEach((s, i) => s.classList.toggle('active', i === current));
+    counter.innerHTML = `<b>${current + 1}</b> / ${slides.length}`;
+    const activeCh = slides[current].dataset.chapter;
+    document.querySelectorAll('.chapters .chapter').forEach(el => {
+      el.classList.toggle('active', el.dataset.chapter === activeCh);
+    });
+  }
+
+  function goTo(i) {
+    current = Math.max(0, Math.min(slides.length - 1, i));
+    render();
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') {
+      e.preventDefault();
+      goTo(current + 1);
+    } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+      e.preventDefault();
+      goTo(current - 1);
+    } else if (e.key === 'Home') {
+      goTo(0);
+    } else if (e.key === 'End') {
+      goTo(slides.length - 1);
+    } else if (e.key === 'f' || e.key === 'F') {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+      else document.exitFullscreen();
+    }
+  });
+
+  let idleTimer;
+  function wake() {
+    document.body.classList.remove('idle');
+    document.body.style.cursor = '';
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(() => {
+      document.body.classList.add('idle');
+      document.body.style.cursor = 'none';
+    }, 3200);
+  }
+  ['mousemove','keydown','click'].forEach(ev => document.addEventListener(ev, wake));
+  wake();
+
+  render();
+</script>
+</body>
+</html>
